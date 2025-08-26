@@ -1,0 +1,227 @@
+Round,pick,team,player,position,college,Conf.,notes
+1,1,New England Patriots,Drew Bledsoe †,QB,Washington State,Pac-10,
+1,2,Seattle Seahawks,Rick Mirer,QB,Notre Dame,Ind. (I-A),
+1,3,Phoenix Cardinals,Garrison Hearst †,RB,Georgia,SEC,from N.Y. Jets[R1 - 1]
+1,4,New York Jets,Marvin Jones †,LB,Florida State,ACC,from Phoenix [R1 - 2]
+1,5,Cincinnati Bengals,John Copeland,DE,Alabama,SEC,
+1,6,Tampa Bay Buccaneers,Eric Curry,DE,Alabama,SEC,
+1,7,Chicago Bears,Curtis Conway,WR,USC,Pac-10,
+1,8,New Orleans Saints,Willie Roaf‡†,OT,Louisiana Tech,Ind. (I-A),from Detroit[R1 - 3]
+1,–,New York Giants,The New York Giants forfeited their 1993 first round pick after selecting Dave Brown in the 1992 supplemental draft.,,,,
+1,9,Atlanta Falcons,Lincoln Kennedy †,OT,Washington,Pac-10,
+1,10,Los Angeles Rams,Jerome Bettis‡†,RB,Notre Dame,Ind. (I-A),
+1,11,Denver Broncos,Dan Williams,DE,Toledo,MAC,from Cleveland [R1 - 4]
+1,12,Los Angeles Raiders,Patrick Bates,S,Texas A&M,SWC,
+1*,13,Houston Oilers,Brad Hopkins †,OT,Illinois,Big Ten,from Philadelphia [R1 - 5]
+1,14,Cleveland Browns,Steve Everitt,C,Michigan,Big Ten,from Denver [R1 - 6]
+1,15,Green Bay Packers,Wayne Simmons,LB,Clemson,ACC,
+1,16,Indianapolis Colts,Sean Dawkins,WR,California,Pac-10,
+1,17,Washington Redskins,Tom Carter,CB,Notre Dame,Ind. (I-A),
+1,18,Phoenix Cardinals,Ernest Dye,G,South Carolina,SEC,from Kansas City via San Francisco[R1 - 7]
+1,19,Philadelphia Eagles,Lester Holmes,G,Jackson State,SWAC,from Houston [R1 - 8]
+1*,20,New Orleans Saints,Irv Smith Sr.,TE,Notre Dame,Ind. (I-A),from Phoenix via San Francisco[R1 - 9]
+1,21,Minnesota Vikings,Robert Smith †,RB,Ohio State,Big Ten,
+1,22,San Diego Chargers,Darrien Gordon †,CB,Stanford,Pac-10,
+1,23,Pittsburgh Steelers,Deon Figures,CB,Colorado,Big Eight,
+1,24,Philadelphia Eagles,Leonard Renfro,DT,Colorado,Big Eight,
+1,25,Miami Dolphins,O.J. McDuffie,WR,Penn State,Ind. (I-A),
+1,26,San Francisco 49ers,Dana Stubblefield †,DT,Kansas,Big Eight,from New Orleans [R1 - 10]
+1,27,San Francisco 49ers,Todd Kelly,DE,Tennessee,SEC,
+1,28,Buffalo Bills,Thomas Smith,CB,North Carolina,ACC,
+1,29,Green Bay Packers,George Teague,FS,Alabama,SEC,from Dallas [R1 - 11]
+2,30,Seattle Seahawks,Carlton Gray,CB,UCLA,Pac-10,
+2,31,New England Patriots,Chris Slade †,DE,Virginia,ACC,
+2,32,Phoenix Cardinals,Ben Coleman,G,Wake Forest,ACC,
+2,33,Detroit Lions,Ryan McNeil †,CB,Miami (FL),Big East,from N.Y. Jets [R2 - 1]
+2,34,Tampa Bay Buccaneers,Demetrius DuBose,LB,Notre Dame,Ind. (I-A),
+2,35,Chicago Bears,Carl Simpson,DT,Florida State,ACC,
+2,36,New York Jets,Coleman Rudolph,DE,Georgia Tech,ACC,from Detroit [R2 - 2]
+2,37,Cincinnati Bengals,Tony McGee,TE,Michigan,Big Ten,
+2,38,Atlanta Falcons,Roger Harper,S,Ohio State,Big Ten,
+2,39,Los Angeles Rams,Troy Drayton,TE,Penn State,Ind. (I-A),
+2,40,New York Giants,Michael Strahan‡†,DE,Texas Southern,SWAC,
+2,41,San Diego Chargers,Natrone Means †,RB,North Carolina,ACC,from L.A. Raiders via San Francisco[R2 - 3]
+2,42,Cleveland Browns,Dan Footman,DE,Florida State,ACC,
+2,43,Denver Broncos,Glyn Milburn †,RB,Stanford,Pac-10,
+2,44,Pittsburgh Steelers,Chad Brown †,LB,Colorado,Big Eight,from Indianapolis [R2 - 4]
+2,45,Washington Redskins,Reggie Brooks,RB,Notre Dame,Ind. (I-A),
+2,46,Dallas Cowboys,Kevin Williams,WR,Miami (FL),Big East,from Green Bay [R2 - 5]
+2,47,Houston Oilers,Micheal Barrow,LB,Miami (FL),Big East,
+2,–,Kansas City Chiefs,Kansas City forfeited their 1993 second-round pick after selecting Darren Mickell in the 1992 supplemental draft.,,,,
+2,48,San Francisco 49ers,Adrian Hardy,CB,Northwestern State,Southland,from San Diego [R2 - 6]
+2,49,Indianapolis Colts,Roosevelt Potts,RB,Northeast Louisiana,Southland,from Pittsburgh [R2 - 7]
+2,50,Philadelphia Eagles,Victor Bailey,WR,Missouri,Big Eight,
+2,51,New England Patriots,Todd Rucci,G,Penn State,Ind. (I-A),from Miami [R2 - 8]
+2,52,Minnesota Vikings,Qadry Ismail,WR,Syracuse,Big East,
+2,53,New Orleans Saints,Reggie Freeman,LB,Florida State,ACC,
+2,54,Dallas Cowboys,Darrin Smith,LB,Miami (FL),Big East,from San Francisco via Green Bay[R2 - 9]
+2,55,Buffalo Bills,John Parrella,DT,Nebraska,Big Eight,
+2,56,New England Patriots,Vincent Brisby,WR,Northeast Louisiana,Southland,from Dallas via San Francisco[R2 - 10]
+3,57,Minnesota Vikings,John Gerak,G,Penn State,Ind. (I-A),from New England via Seattle[R3 - 1]
+3,58,Los Angeles Raiders,Billy Joe Hobert,QB,Washington,Pac-10,
+3,59,Cincinnati Bengals,Steve Tovar,LB,Ohio State,Big Ten,from N.Y. Jets [R3 - 2]
+3,60,Tampa Bay Buccaneers,Lamar Thomas,WR,Miami (FL),Big East,from Phoenix [R3 - 3]
+3,61,Chicago Bears,Chris Gedney,TE,Syracuse,Big East,
+3,62,Detroit Lions,Antonio London,DT,Alabama,SEC,
+3,63,Cincinnati Bengals,Ty Parten,DT,Arizona,Pac-10,
+3,64,San Diego Chargers,Joe Cocozzo,G,Michigan,Big Ten,from Tampa Bay [R3 - 4]
+3,65,Indianapolis Colts,Ray Buchanan †,CB,Louisville,Ind. (I-A),from L.A. Rams [R3 - 5]
+3,66,New York Giants,Marcus Buckley,LB,Texas A&M,SWC,
+3,67,Atlanta Falcons,Harold Alexander,P,Appalachian State,SoCon,
+3,68,Detroit Lions,Mike Compton,C,West Virginia,Big East,from Cleveland [R3 - 6]
+3,69,Denver Broncos,Rondell Jones,S,North Carolina,ACC,from L.A. Raiders [R3 - 7]
+3,70,Denver Broncos,Jason Elam †,K,Hawaii,WAC,
+3,71,Washington Redskins,Rick Hamilton,LB,UCF,Ind. (I-AA),
+3,72,Los Angeles Raiders,James Trapp,CB,Clemson,ACC,from Green Bay [R3 - 8]
+3,73,Los Angeles Rams,Russell White,RB,California,Pac-10,from Indianapolis [R3 - 9]
+3,74,Kansas City Chiefs,Will Shields‡†,G,Nebraska,Big Eight,
+3,75,Philadelphia Eagles,Derrick Frazier,CB,Texas A&M,SWC,from Houston [R3 - 10]
+3,76,Pittsburgh Steelers,Andre Hastings,WR,Georgia,SEC,
+3,77,Philadelphia Eagles,Mike Reid,FS,NC State,ACC,
+3,78,Miami Dolphins,Terry Kirby,RB,Virginia,ACC,
+3,79,Minnesota Vikings,Gilbert Brown,DT,Kansas,Big Eight,
+3,80,Washington Redskins,"Bunn, EdEd Bunn",P,Texas-El Paso,WAC,from San Diego [R3 - 11]
+3,81,Green Bay Packers,Earl Dotson,OT,Texas A&M–Kingsville,LSC,from New Orleans via San Francisco and L.A. Raiders[R3 - 12]
+3,82,Tampa Bay Buccaneers,John Lynch‡†,SS,Stanford,Pac-10,from San Francisco via San Diego[R3 - 13]
+3,83,Cleveland Browns,Mike Caldwell,LB,Middle Tennessee,OVC,from Buffalo via Atlanta and Denver[R3 - 14]
+3,84,Dallas Cowboys,Mike Middleton,S,Indiana,Big Ten,
+3,85,Seattle Seahawks,Dean Wells,LB,Kentucky,SEC,
+4,86,New England Patriots,Kevin Johnson,DT,Texas Southern,SWAC,
+4,87,Phoenix Cardinals,Ronald Moore,RB,Pittsburg State (KS),MIAA,
+4,88,New York Jets,"Ware, DavidDavid Ware",OT,Virginia,ACC,
+4,89,New Orleans Saints,Lorenzo Neal †,FB,Fresno State,WAC,from Detroit [R4 - 1]
+4,90,Cincinnati Bengals,Marcello Simmons,CB,SMU,SWC,
+4,91,Tampa Bay Buccaneers,Rudy Harris,RB,Clemson,ACC,
+4,92,Indianapolis Colts,Derwin Gray,S,BYU,WAC,from Chicago [R4 - 2]
+4,93,New York Giants,Greg Bishop,OT,Pacific,Big West,
+4,94,Dallas Cowboys,Derrick Lassic,RB,Alabama,SEC,from Atlanta via Green Bay [R4 - 3]
+4,95,San Diego Chargers,Raylee Johnson,DE,Arkansas,SEC,from L.A. Rams [R4 - 4]
+4,96,Dallas Cowboys,Ron Stone †,G,Boston College,Big East,from L.A. Raiders [R4 - 5]
+4,97,Chicago Bears,Todd Perry,G,Kentucky,SEC,from Cleveland [R4 - 6]
+4,98,Denver Broncos,Jeff Robinson,DE,Idaho,Big Sky,
+4,99,San Diego Chargers,Lewis Bush,LB,Washington State,Pac-10,from Green Bay via New England [R4 - 7]
+4,100,Chicago Bears,Myron Baker,LB,Louisiana Tech,Ind. (I-A),from Indianapolis [R4 - 8]
+4,101,Washington Redskins,Sterling Palmer,DE,Florida State,ACC,
+4,102,Houston Oilers,Travis Hannah,WR,USC,Pac-10,
+4,103,Kansas City Chiefs,Jaime Fields,LB,Washington,Pac-10,
+4,104,Tampa Bay Buccaneers,Horace Copeland,WR,Miami (FL),Big East,from Philadelphia via San Diego [R4 - 9]
+4,105,Miami Dolphins,Ronnie Bradford,CB,Colorado,Big Eight,
+4,106,Minnesota Vikings,Ashley Sheppard,LB,Clemson,ACC,
+4,107,Indianapolis Colts,Devon McDonald,LB,Notre Dame,Ind. (I-A),from San Diego via Pittsburgh [R4 - 10]
+4,108,Pittsburgh Steelers,Kevin Henry,DE,Mississippi State,SEC,
+4,109,New Orleans Saints,Derek Brown,RB,Nebraska,Big Eight,
+4,110,New England Patriots,Corwin Brown,SS,Michigan,Big Ten,from San Francisco via San Diego[R4 - 11]
+4,111,Buffalo Bills,Russell Copeland,WR,Memphis State,Ind. (I-A),
+4,112,Chicago Bears,Albert Fontenot,DE,Baylor,SWC,from Dallas via Green Bay[R4 - 12]
+5,113,New England Patriots,Scott Sisson,K,Georgia Tech,ACC,
+5,114,Seattle Seahawks,Terrence Warren,WR,Hampton,CIAA,
+5,115,New York Jets,Fred Baxter,TE,Auburn,SEC,
+5,116,San Francisco 49ers,Artie Smith,DT,Louisiana Tech,Ind. (I-A),from Phoenix [R5 - 1]
+5,117,Cincinnati Bengals,Forey Duckett,CB,Nevada,Big West,
+5,118,Green Bay Packers,Mark Brunell †,QB,Washington,Pac-10,from Tampa Bay [R5 - 2]
+5,119,Green Bay Packers,James Willis,LB,Auburn,SEC,from Chicago [R5 - 3]
+5,120,New York Jets,Adrian Murrell,RB,West Virginia,Big East,from Detroit [R5 - 4]
+5,121,Atlanta Falcons,Ron George,LB,Stanford,Pac-10,
+5,122,Los Angeles Rams,Sean LaChapelle,WR,UCLA,Pac-10,
+5,123,New York Giants,Tommy Thigpen,LB,North Carolina,ACC,
+5,124,Cleveland Browns,Herman Arvie,T,Grambling State,SWAC,
+5,125,Los Angeles Raiders,Olanda Truitt,WR,Mississippi State,SEC,
+5,126,Denver Broncos,Kevin Williams,RB,UCLA,Pac-10,
+5,127,Los Angeles Rams,Chuck Belin,G,Wisconsin,Big Ten,from L.A. Rams [R5 - 5]
+5,128,Washington Redskins,Greg Huntington,C,Penn State,Ind. (I-A),
+5,129,New York Jets,Kenny Shedd,WB,Northern Iowa,Gateway,from Green Bay [R5 - 6]
+5,130,Kansas City Chiefs,Lindsay Knapp,G,Notre Dame,Ind. (I-A),
+5,131,Houston Oilers,John Henry Mills †,TE,Wake Forest,ACC,
+5,132,Miami Dolphins,Chris Gray,G,Auburn,SEC,
+5,133,Minnesota Vikings,Everett Lindsay,G,Ole Miss,SEC,
+5,134,San Diego Chargers,"Dunson, WalterWalter Dunson",WR,Middle Tennessee,OVC,
+5,135,Pittsburgh Steelers,Lonnie Palelei,G,UNLV,Big West,
+5,136,Buffalo Bills,Mike Devlin,C,Iowa,Big Ten,from Philadelphia [R5 - 7]
+5,137,New Orleans Saints,Tyrone Hughes †,CB,Nebraska,Big Eight,
+5,138,New England Patriots,Rich Griffith,TE,Arizona,Pac-10,from San Francisco via San Diego[R5 - 8]
+5,139,Buffalo Bills,Sebastian Savage,CB,NC State,ACC,
+5,140,Pittsburgh Steelers,Marc Woodard,LB,Mississippi State,SEC,from Dallas [R5 - 9]
+6,141,Green Bay Packers,Doug Evans,CB,Louisiana Tech,Ind. (I-A),from Seattle [R6 - 1]
+6,142,New England Patriots,"Hatch, LawrenceLawrence Hatch",CB,Florida,SEC,
+6,143,Phoenix Cardinals,"Wallerstedt, BrettBrett Wallerstedt",LB,Arizona State,Pac-10,
+6,144,New York Jets,Richie Anderson †,FB,Penn State,Ind. (I-A),
+6,145,Tampa Bay Buccaneers,Chidi Ahanotu,DT,California,Pac-10,
+6,146,Chicago Bears,Dave Hoffmann,LB,Washington,Pac-10,
+6,147,Detroit Lions,Greg Jeffries,S,Virginia,ACC,
+6,148,Cincinnati Bengals,Tom Scott,OT,East Carolina,Ind. (I-A),
+6,149,Los Angeles Rams,Deral Boykin,CB,Louisville,Ind. (I-A),
+6,150,New York Giants,"Davis, ScottScott Davis",G,Iowa,Big Ten,
+6,151,Atlanta Falcons,Mitch Lyons,TE,Michigan State,Big Ten,
+6,152,Green Bay Packers,Paul Hutchins,OT,Western Michigan,MAC,from L.A. Raiders [R6 - 2]
+6,153,Cleveland Browns,Rich McKenzie,LB,Penn State,Ind. (I-A),
+6,154,Denver Broncos,"Bonner, MelvinMelvin Bonner",WR,Baylor,SWC,
+6,155,Washington Redskins,Darryl Morrison,S,Arizona,Pac-10,
+6,156,Green Bay Packers,Tim Watson,S,Howard,MEAC,from Green Bay via Indianapolis and Chicago [R6 - 3]
+6,157,Indianapolis Colts,Carlos Etheredge,TE,Miami (FL),Big East,
+6,158,Houston Oilers,Chuck Bradley,OT,Kentucky,SEC,
+6,159,Kansas City Chiefs,"Turner, DariusDarius Turner",RB,Washington,Pac-10,
+6,160,Washington Redskins,Frank Wycheck †,TE,Maryland,ACC,from Minnesota [R6 - 4]
+6,161,San Diego Chargers,Eric Castle,S,Oregon,Pac-10,
+6,162,Pittsburgh Steelers,Willie Williams,CB,Western Carolina,SoCon,
+6,163,Philadelphia Eagles,Derrick Oden,LB,Alabama,SEC,
+6,164,Miami Dolphins,Robert O'Neal,CB,Clemson,ACC,
+6,165,New Orleans Saints,Ronnie Dixon,DT,Cincinnati,Ind. (I-A),
+6,166,San Francisco 49ers,Chris Dalman,G,Stanford,Pac-10,
+6,167,Buffalo Bills,Corbin Lacina,G,Augustana College (SD),NCC,
+6,168,Dallas Cowboys,Barry Minter,LB,Tulsa,Ind. (I-A),
+7,169,Denver Broncos,Clarence Williams,TE,Washington State,Pac-10,from New England via Atlanta [R7 - 1]
+7,170,Seattle Seahawks,Michael McCrary †,DE,Wake Forest,ACC,
+7,171,New York Jets,"Millen, AlecAlec Millen",T,Georgia,SEC,
+7,172,Phoenix Cardinals,"White, WillWill White",DB,Florida,SEC,
+7,173,Chicago Bears,Keshon Johnson,CB,Arizona,Pac-10,
+7,174,Detroit Lions,Ty Hallock,LB,Michigan State,Big Ten,
+7,175,Cincinnati Bengals,Lance Gunn,S,Texas,SWC,
+7,176,Tampa Bay Buccaneers,Tyree Davis,WR,Central Arkansas,Arkansas,
+7,177,New York Giants,Todd Peterson,K,Georgia,SEC,
+7,178,Atlanta Falcons,Darnell Walker,CB,Oklahoma,Big Eight,
+7,179,Los Angeles Rams,Brad Fichtel,C,Eastern Illinois,Gateway,
+7,180,Cleveland Browns,Travis Hill,LB,Nebraska,Big Eight,
+7,181,Los Angeles Raiders,Greg Biekert,LB,Colorado,Big Eight,
+7,182,Denver Broncos,Tony Kimbrough,WR,Jackson State,SWAC,
+7,183,Green Bay Packers,Bob Kuberski,DE,Navy,Ind. (I-A),
+7,184,Indianapolis Colts,"Lewis, LanceLance Lewis",RB,Nebraska,Big Eight,
+7,185,Pittsburgh Steelers,Jeff Zgonina,DT,Purdue,Big Ten,from Washington [R7 - 2]
+7,186,Kansas City Chiefs,Danan Hughes,WR,Iowa,Big Ten,
+7,187,Houston Oilers,Patrick Robinson,WR,Tennessee State,OVC,
+7,188,San Diego Chargers,Doug Miller,LB,South Dakota State,NCC,
+7,189,Pittsburgh Steelers,Craig Keith,TE,Lenoir–Rhyne,SAC,
+7,190,Philadelphia Eagles,Joey Mickey,TE,Oklahoma,Big Eight,
+7,191,Miami Dolphins,David Merritt,LB,NC State,ACC,
+7,192,Minnesota Vikings,Gino Torretta,QB,Miami (FL),Big East,
+7,193,New Orleans Saints,Othello Henderson,CB,UCLA,Pac-10,
+7,194,San Francisco 49ers,Troy Wilson,LB,Pittsburg State (KS),MIAA,
+7,195,Buffalo Bills,"Harris, WillieWillie Harris",WR,Mississippi State,SEC,
+7,196,Dallas Cowboys,Brock Marion †,S,Nevada,Big West,
+8,197,Seattle Seahawks,Jeff Blackshear,G,Northeast Louisiana,Southland,
+8,198,New England Patriots,Troy Brown †,WR,Marshall,SoCon,
+8,199,Phoenix Cardinals,"Brown, ChadChad Brown",DE,Ole Miss,SEC,
+8,200,New York Jets,Craig Hentrich †,P,Notre Dame,Ind. (I-A),
+8,201,Detroit Lions,Kevin Miniefield,CB,Arizona State,Pac-10,
+8,202,Cincinnati Bengals,Doug Pelfrey,K,Kentucky,SEC,
+8,203,Dallas Cowboys,Dave Thomas,CB,Tennessee,SEC,from Tampa Bay [R8 - 1]
+8,204,Seattle Seahawks,Antonio Edwards,DE,Valdosta State,Gulf South,from Chicago [R8 - 2]
+8,205,Atlanta Falcons,"Baker, ShannonShannon Baker",WR,Florida State,ACC,
+8,206,Los Angeles Rams,"Buffaloe, JeffJeff Buffaloe",P,Memphis State,Ind. (I-A),
+8,207,New York Giants,Jessie Armstead †,LB,Miami (FL),Big East,
+8,208,Los Angeles Raiders,Greg Robinson,RB,Northeast Louisiana,Southland,
+8,209,Los Angeles Rams,Maa Tanuvasa,DT,Hawaii,WAC,from Cleveland [R8 - 3]
+8,210,Denver Broncos,Brian Stablein,WB,Ohio State,Big Ten,
+8,211,Indianapolis Colts,"Thomas, MarquiseMarquise Thomas",LB,Ole Miss,SEC,
+8,212,Washington Redskins,Lamont Hollinquest,LB,USC,Pac-10,
+8,213,Dallas Cowboys,Reggie Givens,CB,Penn State,Ind. (I-A),from Green Bay [R8 - 4]
+8,214,Houston Oilers,Blaine Bishop †,S,Ball State,MAC,
+8,215,Phoenix Cardinals,Stevie Anderson,WR,Grambling State,SWAC,from Kansas City [R8 - 5]
+8,216,Pittsburgh Steelers,Alex Van Pelt,QB,Pittsburgh,Big East,
+8,217,Philadelphia Eagles,Doug Skene,OT,Michigan,Big Ten,
+8,218,Miami Dolphins,Dwayne Gordon,LB,New Hampshire,Yankee,
+8,219,San Francisco 49ers,Elvis Grbac †,QB,Michigan,Big Ten,from Minnesota [R8 - 6]
+8,220,Tampa Bay Buccaneers,"Branch, DarrickDarrick Branch",WR,Hawaii,WAC,from San Diego [R8 - 7]
+8,221,New Orleans Saints,Jon Kirksey,DT,Sacramento State,Western,
+8,222,San Diego Chargers,Trent Green †,QB,Indiana,Big Ten,from San Francisco [R8 - 8]
+8,223,Buffalo Bills,"Leuneberg, ChrisChris Leuneberg",T,West Chester (PA),PSAC,
+8,224,Tampa Bay Buccaneers,Daron Alcorn,K,Akron,MAC,from Dallas [R8 - 9]

@@ -1,0 +1,340 @@
+Section,Round,pick,team,player,position,college,Conf.,notes
+Draft Table,1,1,Tampa Bay Buccaneers,Vinny Testaverde †,QB,Miami (FL),Ind. (I-A),Heisman Trophy winner
+Draft Table,1,2,Indianapolis Colts,Cornelius Bennett †,LB,Alabama,SEC,
+Draft Table,1,3,Houston Oilers,Alonzo Highsmith,RB,Miami (FL),Ind. (I-A),from Buffalo[R1 - 1]
+Draft Table,1,4,Green Bay Packers,Brent Fullwood †,RB,Auburn,SEC,
+Draft Table,1,5,Cleveland Browns,Mike Junkin,LB,Duke,ACC,from San Diego[R1 - 2]
+Draft Table,1,6,St. Louis Cardinals,Kelly Stouffer,QB,Colorado State,WAC,
+Draft Table,1,7,Detroit Lions,Reggie Rogers,DT,Washington,Pac-10,
+Draft Table,1,8,Buffalo Bills,Shane Conlan †,LB,Penn State,Ind. (I-A),from Houston[R1 - 3]
+Draft Table,1,9,Philadelphia Eagles,Jerome Brown †,DT,Miami (FL),Ind. (I-A),
+Draft Table,1,10,Pittsburgh Steelers,Rod Woodson‡†,CB,Purdue,Big Ten,
+Draft Table,1,11,New Orleans Saints,Shawn Knight,NT,BYU,WAC,
+Draft Table,1,12,Dallas Cowboys,Danny Noonan,DT,Nebraska,Big Eight,
+Draft Table,1,13,Atlanta Falcons,Chris Miller †,QB,Oregon,Pac-10,
+Draft Table,1,14,Minnesota Vikings,D. J. Dozier,RB,Penn State,Ind. (I-A),from Miami[R1 - 4]
+Draft Table,1,15,Los Angeles Raiders,John Clay,OT,Missouri,Big Eight,
+Draft Table,1,16,Miami Dolphins,John Bosa,DE,Boston College,Ind. (I-A),from Minnesota[R1 - 5]
+Draft Table,1,17,Cincinnati Bengals,Jason Buck,DE,BYU,WAC,
+Draft Table,1,18,Seattle Seahawks,Tony Woods,DE,Pittsburgh,Ind. (I-A),
+Draft Table,1,19,Kansas City Chiefs,Paul Palmer,RB,Temple,Ind. (I-A),
+Draft Table,1,20,Houston Oilers,Haywood Jeffires †,WR,NC State,ACC,from L.A. Rams[R1 - 6]
+Draft Table,1,21,New York Jets,Roger Vick,FB,Texas A&M,SWC,
+Draft Table,1,22,San Francisco 49ers,Harris Barton †,OT,North Carolina,ACC,
+Draft Table,1,23,New England Patriots,Bruce Armstrong †,OT,Louisville,Ind. (I-A),
+Draft Table,1,24,San Diego Chargers,Rod Bernstine,RB,Texas A&M,SWC,from Cleveland[R1 - 7]
+Draft Table,1,25,San Francisco 49ers,Terrence Flagler,RB,Clemson,ACC,from Washington[R1 - 8]
+Draft Table,1,26,Chicago Bears,Jim Harbaugh †,QB,Michigan,Big Ten,
+Draft Table,1,27,Denver Broncos,Ricky Nattiel,WR,Florida,SEC,
+Draft Table,1,28,New York Giants,Mark Ingram,WR,Michigan State,Big Ten,
+Draft Table,2,29,Buffalo Bills,Nate Odomes †,CB,Wisconsin,Big Ten,from Tampa Bay[R2 - 1]
+Draft Table,2,30,Washington Redskins,Brian Davis,CB,Nebraska,Big Eight,from Indianapolis[R2 - 2]
+Draft Table,2,31,Atlanta Falcons,Kenny Flowers,RB,Clemson,ACC,from Green Bay[R2 - 3]
+Draft Table,2,32,Cleveland Browns,Gregg Rakoczy,C,Miami (FL),Ind. (I-A),from San Diego[R2 - 4]
+Draft Table,2,33,Buffalo Bills,Roland Mitchell,CB,Texas Tech,SWC,
+Draft Table,2,34,St. Louis Cardinals,Tim McDonald †,S,USC,Pac-10,
+Draft Table,2,35,Kansas City Chiefs,Christian Okoye †,FB,Azusa Pacific,Ind. (NAIA),from Houston[R2 - 5]
+Draft Table,2,36,Tampa Bay Buccaneers,Ricky Reynolds,CB,Washington State,Pac-10,from Detroit via Houston and Buffalo[R2 - 6]
+Draft Table,2,37,San Francisco 49ers,Jeff Bregel,G,USC,Pac-10,from Philadelphia[R2 - 7]
+Draft Table,2,38,Pittsburgh Steelers,Delton Hall,CB,Clemson,ACC,
+Draft Table,2,39,Dallas Cowboys,Ron Francis,CB,Baylor,SWC,
+Draft Table,2,40,New Orleans Saints,Lonzell Hill,WR,Washington,Pac-10,
+Draft Table,2,41,Green Bay Packers,Johnny Holland,LB,Texas A&M,SWC,from Atlanta[R2 - 8]
+Draft Table,2,42,New York Jets,Alex Gordon,LB,Cincinnati,Ind. (I-A),from L. A. Raiders[R2 - 9]
+Draft Table,2,43,Miami Dolphins,Rick Graf,LB,Wisconsin,Big Ten,
+Draft Table,2,44,Minnesota Vikings,Ray Berry,LB,Baylor,SWC,
+Draft Table,2,45,Seattle Seahawks,Dave Wyman,LB,Stanford,Pac-10,
+Draft Table,2,46,Houston Oilers,Walter Johnson,LB,Louisiana Tech,Southland,from Kansas City[R2 - 10]
+Draft Table,2,47,Los Angeles Rams,Donald Evans,DE,Winston-Salem State,CIAA,
+Draft Table,2,48,Washington Redskins,"Kleine, WallyWally Kleine",OT,Notre Dame,Ind. (I-A),from N.Y. Jets via L.A. Raiders[R2 - 11]
+Draft Table,2,49,Cincinnati Bengals,Eric Thomas †,CB,Tulane,Ind. (I-A),
+Draft Table,2,50,Tampa Bay Buccaneers,Winston Moss,LB,Miami (FL),Ind. (I-A),from San Francisco[R2 - 12]
+Draft Table,2,51,Tampa Bay Buccaneers,Don Smith,RB,Mississippi State,SEC,from New England[R2 - 13]
+Draft Table,2,52,Los Angeles Raiders,Bruce Wilkerson,OT,Tennessee,SEC,from Washington[R2 - 14]
+Draft Table,2,53,San Diego Chargers,Lou Brock,CB,USC,Pac-10,from Cleveland[R2 - 15]
+Draft Table,2,54,Chicago Bears,Ron Morris,WR,SMU,SWC,
+Draft Table,2,55,New York Giants,Adrian White,S,Florida,SEC,from Denver[R2 - 16]
+Draft Table,2,56,Miami Dolphins,Scott Schwedes,WR,Syracuse,Ind. (I-A),from N.Y. Giants via St. Louis[R2 - 17]
+Draft Table,3,57,Tampa Bay Buccaneers,Mark Carrier †,WR,Nicholls State,Gulf Star,
+Draft Table,3,58,Indianapolis Colts,Chris Gambol,OT,Iowa,Big Ten,
+Draft Table,3,59,San Diego Chargers,Karl Wilson,DE,LSU,SEC,
+Draft Table,3,60,Buffalo Bills,David Brandon,LB,Memphis State,Ind. (I-A),
+Draft Table,3,61,Green Bay Packers,Dave Croston,OT,Iowa,Big Ten,
+Draft Table,3,62,St. Louis Cardinals,Rob Awalt,TE,San Diego State,WAC,
+Draft Table,3,63,Detroit Lions,Jerry Ball †,DT,SMU,SWC,
+Draft Table,3,64,Houston Oilers,Cody Carlson,QB,Baylor,SWC,
+Draft Table,3,65,Philadelphia Eagles,Ben Tamburello,C,Auburn,SEC,
+Draft Table,3,66,Pittsburgh Steelers,Charles Lockett,WR,Long Beach State,PCAA,
+Draft Table,3,67,New Orleans Saints,Mike Adams,DB,Arkansas State,Southland,
+Draft Table,3,68,Dallas Cowboys,Jeff Zimmerman,G,Florida,SEC,
+Draft Table,3,69,Green Bay Packers,Scott Stephen,LB,Arizona State,Pac-10,from Atlanta[R3 - 1]
+Draft Table,3,70,St. Louis Cardinals,Colin Scotts,DT,Hawaii,WAC,from Miami[R3 - 2]
+Draft Table,3,71,Green Bay Packers,Frankie Neal,WR,Fort Hays State,CSIAC,from L.A. Raiders[R3 - 3]
+Draft Table,3,72,Minnesota Vikings,Henry Thomas †,DT,LSU,SEC,
+Draft Table,3,73,Kansas City Chiefs,Todd Howard,LB,Texas A&M,SWC,
+Draft Table,3,74,Los Angeles Rams,Cliff Hicks,CB,Oregon,Pac-10,
+Draft Table,3,75,New York Jets,Onzy Elam,LB,Tennessee State,Ind. (I-AA),
+Draft Table,3,76,Cincinnati Bengals,Leonard Ball,DB,Indiana,Big Ten,
+Draft Table,3,77,Cincinnati Bengals,Skip McClendon,DE,Arizona State,Pac-10,from Seattle[R3 - 4]
+Draft Table,3,78,Buffalo Bills,Jamie Mueller,RB,Benedictine,,from San Francisco[R3 - 5]
+Draft Table,3,79,New England Patriots,Bob Perryman,RB,Michigan,Big Ten,
+Draft Table,3,80,Cleveland Browns,Tim Manoa,FB,Penn State,Ind. (I-A),
+Draft Table,3,81,Los Angeles Raiders,Steve Smith,FB,Penn State,Ind. (I-A),from Washington via New England[R3 - 6]
+Draft Table,3,82,Cleveland Browns,Jeff Jaeger †,K,Washington,Pac-10,from Chicago via L.A. Rams[R3 - 7]
+Draft Table,3,83,New York Giants,Stephen Baker,WR,Fresno State,PCAA,
+Draft Table,3,84,Denver Broncos,Michael Brooks †,LB,LSU,SEC,
+Draft Table,4,85,Tampa Bay Buccaneers,Don Graham,LB,Penn State,Ind. (I-A),
+Draft Table,4,86,Indianapolis Colts,Randy Dixon,OT,Pittsburgh,Ind. (I-A),
+Draft Table,4,87,Tampa Bay Buccaneers,Ron Hall,TE,Hawaii,WAC,from Buffalo[R4 - 1]
+Draft Table,4,88,San Diego Chargers,Mark Vlasic,QB,Iowa,Big Ten,
+Draft Table,4,89,Green Bay Packers,Lorenzo Freeman,DT,Pittsburgh,Ind. (I-A),
+Draft Table,4,90,St. Louis Cardinals,Rod Saddler,DT,Texas A&M,SWC,
+Draft Table,4,91,Los Angeles Rams,Doug Bartlett,DT,Northern Illinois,Ind. (I-A),from Houston[R4 - 2]
+Draft Table,4,92,Detroit Lions,Garland Rivers,S,Michigan,Big Ten,
+Draft Table,4,93,Philadelphia Eagles,Byron Evans,LB,Arizona,Pac-10,
+Draft Table,4,94,Pittsburgh Steelers,Thomas Everett †,S,Baylor,SWC,
+Draft Table,4,95,Dallas Cowboys,Kelvin Martin,WR,Boston College,Ind. (I-A),
+Draft Table,4,96,New Orleans Saints,Steve Trapilo,G,Boston College,Ind. (I-A),
+Draft Table,4,97,Atlanta Falcons,Ralph Van Dyke,OT,Southern Illinois,Gateway,
+Draft Table,4,98,New England Patriots,Rich Gannon †,QB,Delaware,Yankee,from L. A. Raiders[R4 - 3]
+Draft Table,4,99,Miami Dolphins,Troy Stradford,RB,Boston College,Ind. (I-A),
+Draft Table,4,100,Minnesota Vikings,Reggie Rutland,S,Georgia Tech,ACC,
+Draft Table,4,101,Chicago Bears,Sean Smith,DE,Grambling State,SWAC,from L. A. Rams[R4 - 4]
+Draft Table,4,102,New England Patriots,"Beasley, DerrickDerrick Beasley",DB,Winston-Salem State,CIAA,from N. Y. Jets via L.A. Raiders[R4 - 5]
+Draft Table,4,103,Cincinnati Bengals,Jim Riggs,TE,Clemson,ACC,
+Draft Table,4,104,Seattle Seahawks,Mark Moore,DB,Oklahoma State,Big Eight,
+Draft Table,4,105,Houston Oilers,Mark Dusbabek,LB,Minnesota,Big Ten,from Kansas City[R4 - 6]
+Draft Table,4,106,Tampa Bay Buccaneers,Bruce Hill,WR,Arizona State,Pac-10,from San Francisco[R4 - 7]
+Draft Table,4,107,New England Patriots,Tim Jordan,LB,Wisconsin,Big Ten,
+Draft Table,4,108,Los Angeles Rams,Larry Kelm,LB,Texas A&M,SWC,from Cleveland[R4 - 8]
+Draft Table,4,109,Buffalo Bills,Leon Seals,DE,Jackson State,SWAC,from Washington[R4 - 9]
+Draft Table,4,110,Los Angeles Raiders,Steve Beuerlein †,QB,Notre Dame,Ind. (I-A),from Chicago[R4 - 10]
+Draft Table,4,111,Denver Broncos,Marc Munford,LB,Nebraska,Big Eight,
+Draft Table,4,112,New York Giants,Odessa Turner,WR,Northwestern State,Gulf Star,
+Draft Table,5,113,New England Patriots,Danny Villa,OT,Arizona State,Pac-10,from Tampa Bay[R5 - 1]
+Draft Table,5,114,Indianapolis Colts,Roy Banks,WR,Eastern Illinois,Gateway,
+Draft Table,5,115,San Diego Chargers,Nelson Jones,DB,NC State,ACC,from Green Bay[R5 - 2]
+Draft Table,5,116,New England Patriots,Tom Gibson,DE,Northern Arizona,Big Sky,from San Diego[R5 - 3]
+Draft Table,5,117,Washington Redskins,Timmy Smith,RB,Texas Tech,SWC,from Buffalo[R5 - 4]
+Draft Table,5,118,St. Louis Cardinals,George Swarn,RB,Miami (OH),MAC,
+Draft Table,5,119,Seattle Seahawks,Tommie Agee,RB,Auburn,SEC,from Detroit[R5 - 5]
+Draft Table,5,120,Chicago Bears,"Bryan, SteveSteve Bryan",DE,Oklahoma,Big Eight,from Houston via Washington and L. A. Raiders[R5 - 6]
+Draft Table,5,121,Philadelphia Eagles,David Alexander,C,Tulsa,Ind. (I-A),
+Draft Table,5,122,Pittsburgh Steelers,Hardy Nickerson †,LB,California,Pac-10,
+Draft Table,5,123,New Orleans Saints,Milton Mack,CB,Alcorn State,SWAC,
+Draft Table,5,124,Dallas Cowboys,Everett Gay,WR,Texas,SWC,
+Draft Table,5,125,Atlanta Falcons,Mark Mraz,DE,Utah State,Big West,
+Draft Table,5,126,St. Louis Cardinals,John Bruno,P,Penn State,Ind. (I-A),from Miami[R5 - 7]
+Draft Table,5,127,St. Louis Cardinals,Ilia Jarostchuk,LB,New Hampshire,Yankee,from L. A. Raiders[R5 - 8]
+Draft Table,5,128,Kansas City Chiefs,Kitrick Taylor,WR,Washington State,Pac-10,from Minnesota via Miami[R5 - 9]
+Draft Table,5,129,New York Jets,Kirby Jackson,CB,Mississippi State,SEC,
+Draft Table,5,130,Cincinnati Bengals,Marc Logan,RB,Kentucky,SEC,
+Draft Table,5,131,Seattle Seahawks,Ruben Rodriguez,P,Arizona,Pac-10,
+Draft Table,5,132,Miami Dolphins,Chris Conlin,OT,Penn State,Ind. (I-A),from Kansas City[R5 - 10]
+Draft Table,5,133,Houston Oilers,Spencer Tillman,RB,Oklahoma,Big Eight,from L.A. Rams [R5 - 11]
+Draft Table,5,134,San Francisco 49ers,"Jokisch, PaulPaul Jokisch",WR,Michigan,Big Ten,
+Draft Table,5,135,Tampa Bay Buccaneers,Henry Rolling,LB,Nevada,Big Sky,from New England[R5 - 12]
+Draft Table,5,136,Los Angeles Rams,Scott Mersereau,DT,Southern Connecticut State,Ind. (Div. II),from Cleveland[R5 - 13]
+Draft Table,5,137,Tampa Bay Buccaneers,Tony Mayes,S,Kentucky,SEC,from Washington[R5 - 14]
+Draft Table,5,138,Chicago Bears,Will Johnson,DE,Northeast Louisiana,Southland,
+Draft Table,5,139,Cincinnati Bengals,Greg Horne,P,Arkansas,SWC,from Denver[R5 - 15]
+Draft Table,5,140,New York Giants,Paul O'Connor,G,Miami (FL),Ind. (I-A),
+Draft Table,6,141,Pittsburgh Steelers,Tim Johnson,DT,Penn State,Ind. (I-A),from Tampa Bay[R6 - 1]
+Draft Table,6,142,Indianapolis Colts,Freddie Robinson,S,Alabama,SEC,
+Draft Table,6,143,Tampa Bay Buccaneers,Steve Bartalo,RB,Colorado State,WAC,from San Diego via Atlanta and San Diego[R6 - 2]
+Draft Table,6,144,Washington Redskins,Steve Gage,S,Tulsa,Ind. (I-A),from Buffalo[R6 - 3]
+Draft Table,6,145,Green Bay Packers,"Marshall, WillieWillie Marshall",WR,Temple,Ind. (I-A),
+Draft Table,6,146,St. Louis Cardinals,Mark Garalczyk,DT,Western Michigan,MAC,
+Draft Table,6,147,Houston Oilers,Al Smith †,LB,Utah State,Big West,
+Draft Table,6,148,Detroit Lions,Danny Lockett,LB,Arizona,Pac-10,
+Draft Table,6,149,Philadelphia Eagles,"Moten, RonRon Moten",LB,Florida,SEC,
+Draft Table,6,150,Pittsburgh Steelers,Greg Lloyd †,LB,Fort Valley State,SIAC,
+Draft Table,6,151,Dallas Cowboys,Joe Onosai,G,Hawaii,WAC,
+Draft Table,6,152,New Orleans Saints,"Henley, ThomasThomas Henley",WR,Stanford,Pac-10,
+Draft Table,6,153,Atlanta Falcons,"Kiser, PaulPaul Kiser",G,Wake Forest,ACC,
+Draft Table,6,154,Chicago Bears,John Adickes,C,Baylor,SWC,from L. A. Raiders[R6 - 4]
+Draft Table,6,155,Miami Dolphins,Lance Sellers,LB,Boise State,Big Sky,
+Draft Table,6,156,Minnesota Vikings,Greg Richardson,WR,Alabama,SEC,
+Draft Table,6,157,Cincinnati Bengals,Sonny Gordon,S,Ohio State,Big Ten,
+Draft Table,6,158,Philadelphia Eagles,Chris Pike,DT,Tulsa,Ind. (I-A),from Seattle[R6 - 5]
+Draft Table,6,159,Houston Oilers,Toby Caston,LB,LSU,SEC,from Kansas City[R6 - 6]
+Draft Table,6,160,New York Giants,"Richardson, TimTim Richardson",RB,Pacific,PCAA,from L. A. Rams[R6 - 7]
+Draft Table,6,161,New York Jets,Tracy Martin,WR,North Dakota,NCC,
+Draft Table,6,162,San Francisco 49ers,"White, BobBob White",LB,Penn State,Ind. (I-A),
+Draft Table,6,163,New England Patriots,Gene Taylor,WR,Fresno State,PCAA,
+Draft Table,6,164,Washington Redskins,Ed Simmons,OT,Eastern Washington,Ind. (I-AA),
+Draft Table,6,165,Cleveland Browns,Stephen Braggs,CB,Texas,SWC,
+Draft Table,6,166,Los Angeles Rams,Jon Embree,TE,Colorado,Big Eight,from Chicago[R6 - 8]
+Draft Table,6,167,Denver Broncos,"Marshall, WarrenWarren Marshall",RB,James Madison,Ind. (I-AA),
+Draft Table,6,168,New York Giants,Doug Riesenberg,OT,California,Pac-10,
+Draft Table,7,169,Tampa Bay Buccaneers,Curt Jarvis,DT,Alabama,SEC,
+Draft Table,7,170,Indianapolis Colts,Mark Bellini,WR,BYU,WAC,
+Draft Table,7,171,Buffalo Bills,Kerry Porter,RB,Washington State,Pac-10,
+Draft Table,7,172,Green Bay Packers,Tony Leiker,DT,Stanford,Pac-10,
+Draft Table,7,173,San Diego Chargers,Jamie Holland,WR,Ohio State,Big Ten,
+Draft Table,7,174,St. Louis Cardinals,"Peoples, TimTim Peoples",DB,Washington,Pac-10,
+Draft Table,7,175,Detroit Lions,Dan Saleaumua †,DT,Arizona State,Pac-10,
+Draft Table,7,176,Houston Oilers,Robert Banks,DT,Notre Dame,Ind. (I-A),
+Draft Table,7,177,Philadelphia Eagles,"Williams, BrianBrian Williams",OT,Central Michigan,MAC,
+Draft Table,7,178,Pittsburgh Steelers,"Kelley, ChrisChris Kelley",TE,Akron,,
+Draft Table,7,179,New Orleans Saints,Gene Atkins,S,Florida A&M,MEAC,
+Draft Table,7,180,Dallas Cowboys,Kevin Sweeney,QB,Fresno State,PCAA,
+Draft Table,7,181,Atlanta Falcons,Michael Reid,LB,Wisconsin,Big Ten,
+Draft Table,7,182,Miami Dolphins,Tom Brown,RB,Pittsburgh,Ind. (I-A),
+Draft Table,7,183,Los Angeles Raiders,Bo Jackson †,RB,Auburn,SEC,Heisman Trophy winner
+Draft Table,7,184,Seattle Seahawks,Roland Barbay,DT,LSU,SEC,from Minnesota[R7 - 1]
+Draft Table,7,185,Seattle Seahawks,Derek Tennell,TE,UCLA,Pac-10,
+Draft Table,7,186,Kansas City Chiefs,Doug Hudson,QB,Nicholls State,Gulf Star,
+Draft Table,7,–,Los Angeles Rams,L.A. Rams traded its seventh-round selection to Philadelphia Eagles in exchange for DE Dennis Harrison. Philadelphia then forfeited the pick by selecting RB Charles Crawford in the 1986 supplemental draft,,,,
+Draft Table,7,187,New York Jets,Gerald Nichols,DT,Florida State,Ind. (I-A),
+Draft Table,7,188,Cincinnati Bengals,"Thatcher, ChrisChris Thatcher",G,Lafayette,Colonial League,
+Draft Table,7,189,San Francisco 49ers,Steve DeLine,K,Colorado State,WAC,
+Draft Table,7,190,Tampa Bay Buccaneers,Harry Swayne,OT,Rutgers,Ind. (I-A),from New England[R7 - 2]
+Draft Table,7,191,Green Bay Packers,"Smith, BillBill Smith",P,Ole Miss,SEC,from Cleveland[R7 - 3]
+Draft Table,7,192,Washington Redskins,Johnny Thomas,CB,Baylor,SWC,
+Draft Table,7,193,Chicago Bears,Archie Harris,OT,William & Mary,Ind. (I-AA),
+Draft Table,7,194,Denver Broncos,Wilbur Strozier,TE,Georgia,SEC,
+Draft Table,7,195,St. Louis Cardinals,William Harris,TE,Bishop,Ind. (Div. III),from N. Y. Giants[R7 - 4]
+Draft Table,8,196,New York Jets,Eddie Hunter,RB,Virginia Tech,Ind.,from Tampa Bay
+Draft Table,8,197,Tampa Bay Buccaneers,Stan Mataele,DT,Arizona,Pac-10,from Indianapolis
+Draft Table,8,198,Green Bay Packers,Jeff Drost,DT,Iowa,Big Ten,
+Draft Table,8,199,San Diego Chargers,"MacEsker, JoeJoe MacEsker",T,UTEP,WAC,
+Draft Table,8,200,Indianapolis Colts,Chuckie Miller,DB,UCLA,Pac-10,from Buffalo
+Draft Table,8,201,St. Louis Cardinals,Steve Alvord,DT,Washington,Pac-10,
+Draft Table,8,202,Houston Oilers,"James, MichaelMichael James",WR,Washington State,Pac-10,
+Draft Table,8,203,Detroit Lions,Dennis Gibson,LB,Iowa State,Big Eight,
+Draft Table,8,204,San Diego Chargers,Michael (Ron) Brown,LB,USC,Pac-10,
+Draft Table,8,205,Pittsburgh Steelers,"Buchanan, CharlesCharles Buchanan",DE,Tennessee State,Ind. (I-AA),
+Draft Table,8,206,Dallas Cowboys,Kevin Gogan †,G,Washington,Pac-10,
+Draft Table,8,207,New Orleans Saints,Toi Cook,CB,Stanford,Pac-10,
+Draft Table,8,208,Atlanta Falcons,"Taliaferro, CurtisCurtis Taliaferro",LB,Virginia Tech,Ind.,
+Draft Table,8,209,Buffalo Bills,"Mesner, BruceBruce Mesner",DT,Maryland,ACC,
+Draft Table,8,210,Miami Dolphins,Joel Williams,TE,Notre Dame,Ind. (I-A),
+Draft Table,8,211,Minnesota Vikings,Rick Fenney,RB,Washington,Pac-10,
+Draft Table,8,212,Miami Dolphins,Mark Dennis,T,Illinois,Big Ten,
+Draft Table,8,213,Los Angeles Rams,Michael Stewart,DB,Fresno State,PCAA,
+Draft Table,8,214,New York Jets,"Rice, MikeMike Rice",P,Montana,Big Sky,
+Draft Table,8,215,Cincinnati Bengals,Solomon Wilcots,CB,Colorado,Big Eight,
+Draft Table,8,216,Seattle Seahawks,Sammy Garza,QB,UTEP,WAC,
+Draft Table,8,217,San Francisco 49ers,David Grayson,LB,Fresno State,PCAA,
+Draft Table,8,218,Kansas City Chiefs,Michael Clemons,RB,William & Mary,Ind. (I-AA),
+Draft Table,8,219,Washington Redskins,Clarence Vaughn,DB,Northern Illinois,Ind. (I-A),
+Draft Table,8,220,Cleveland Browns,"Bullitt, SteveSteve Bullitt",LB,Texas A&M,SWC,
+Draft Table,8,221,Chicago Bears,Paul Migliazzo,LB,Oklahoma,Big Eight,
+Draft Table,8,222,Denver Broncos,Dan Morgan,G,Penn State,Ind. (I-A),
+Draft Table,8,223,New York Giants,Rod Jones,TE,Washington,Pac-10,
+Draft Table,9,224,Tampa Bay Buccaneers,"Armentrout, JoeJoe Armentrout",RB,Wisconsin,Big Ten,
+Draft Table,9,225,New York Giants,"Parker, StanStan Parker",G,Nebraska,Big Eight,
+Draft Table,9,226,San Diego Chargers,Thomas Wilcher,RB,Michigan,Big Ten,
+Draft Table,9,227,Buffalo Bills,Keith McKeller,TE,Jacksonville State,Gulf South,
+Draft Table,9,228,Green Bay Packers,"Harris, GregGreg Harris",G,Wake Forest,ACC,
+Draft Table,9,229,St. Louis Cardinals,Wayne Davis,LB,Alabama,SEC,
+Draft Table,9,230,Detroit Lions,Rick Calhoun,RB,Cal State Fullerton,PCAA,
+Draft Table,9,231,Houston Oilers,"Neighbors, WesWes Neighbors",C,Alabama,SEC,
+Draft Table,9,232,Philadelphia Eagles,"Lambiotte, KenKen Lambiotte",QB,William & Mary,Ind. (I-AA),
+Draft Table,9,233,Pittsburgh Steelers,Joey Clinkscales,WR,Tennessee,SEC,
+Draft Table,9,234,New Orleans Saints,Scott Leach,LB,Ohio State,Big Ten,
+Draft Table,9,235,Dallas Cowboys,Alvin Blount,RB,Maryland,ACC,
+Draft Table,9,236,Atlanta Falcons,Terrence Anthony,DB,Iowa State,Big Eight,
+Draft Table,9,237,Miami Dolphins,Tim Pidgeon,LB,Syracuse,Ind. (I-A),
+Draft Table,9,238,Los Angeles Raiders,Scott Eccles,TE,Eastern New Mexico,LSC,
+Draft Table,9,239,Minnesota Vikings,"Jones, LeonardLeonard Jones",DB,Texas Tech,SWC,
+Draft Table,9,240,Los Angeles Rams,Tracy Ham,RB,Georgia Southern,Ind. (I-AA),
+Draft Table,9,241,New York Jets,Ron McLean,DE,Cal State Fullerton,PCAA,
+Draft Table,9,242,Cincinnati Bengals,"Raddatz, CraigCraig Raddatz",LB,Wisconsin,Big Ten,
+Draft Table,9,243,Seattle Seahawks,M.L. Johnson,LB,Hawaii,WAC,
+Draft Table,9,244,Kansas City Chiefs,Randy Watts,DE,Catawba,,
+Draft Table,9,245,San Francisco 49ers,"Shelley, JonathanJonathan Shelley",DB,Ole Miss,SEC,
+Draft Table,9,246,Tampa Bay Buccaneers,Greg Davis,K,The Citadel,SoCon,
+Draft Table,9,247,Indianapolis Colts,Bob Ontko,LB,Penn State,Ind. (I-A),
+Draft Table,9,248,Washington Redskins,Alfred Jenkins,RB,Arizona,Pac-10,
+Draft Table,9,249,Chicago Bears,Lakei Heimuli,RB,BYU,WAC,
+Draft Table,9,250,Denver Broncos,Bruce Plummer,C,Mississippi State,SEC,
+Draft Table,9,251,New York Giants,Dana Wright,RB,Findlay,—,
+Draft Table,10,252,Tampa Bay Buccaneers,Mike Simmonds,G,Indiana State,Gateway,
+Draft Table,10,253,Indianapolis Colts,Chris Goode,CB,Alabama,SEC,
+Draft Table,10,254,Los Angeles Raiders,Rob Harrison,DB,Sacramento State,Western,
+Draft Table,10,255,Green Bay Packers,Don Majkowski †,QB,Virginia,ACC,
+Draft Table,10,256,San Diego Chargers,Anthony Anderson,S,Grambling State,SWAC,
+Draft Table,10,257,St. Louis Cardinals,Charles Wright,CB,Tulsa,Ind. (I-A),
+Draft Table,10,258,Houston Oilers,Curtis Duncan †,WR,Northwestern,Big Ten,
+Draft Table,10,259,Detroit Lions,"Brown, RaynardRaynard Brown",WR,South Carolina,Ind. (I-A),
+Draft Table,10,260,Philadelphia Eagles,"Carberry, PaulPaul Carberry",DT,Oregon State,Pac-10,
+Draft Table,10,261,Pittsburgh Steelers,Merril Hoge,RB,Idaho State,Big Sky,
+Draft Table,10,262,Dallas Cowboys,Dale Jones,LB,Tennessee,SEC,
+Draft Table,10,263,New Orleans Saints,Robert Clark,WR,North Carolina Central,CIAA,
+Draft Table,10,264,Atlanta Falcons,"Reese, JerryJerry Reese",TE,Illinois,Big Ten,
+Draft Table,10,265,Los Angeles Raiders,John Gesek,G,Sacramento State,Western,
+Draft Table,10,266,Miami Dolphins,"Taylor, BobbyBobby Taylor",DB,Wisconsin,Big Ten,
+Draft Table,10,267,Minnesota Vikings,Bob Riley,OT,Indiana State,Gateway,
+Draft Table,10,268,New York Jets,Sid Lewis,CB,Penn State,Ind. (I-A),
+Draft Table,10,269,Cincinnati Bengals,David McCluskey,RB,Georgia,SEC,
+Draft Table,10,270,Seattle Seahawks,Louis Clark,WR,Mississippi State,SEC,
+Draft Table,10,271,Kansas City Chiefs,James Evans,RB,Southern,SWAC,
+Draft Table,10,272,Los Angeles Rams,"Smith, DavidDavid Smith",LB,Northern Arizona,Big Sky,
+Draft Table,10,273,Los Angeles Raiders,Jim Ellis,LB,Boise State,Big Sky,
+Draft Table,10,274,Washington Redskins,Ted Wilson,WR,UCF,Ind. (Div. II),
+Draft Table,10,275,San Francisco 49ers,John Paye,QB,Stanford,Pac-10,
+Draft Table,10,276,Cleveland Browns,Frank Winters †,C,Western Illinois,Gateway,
+Draft Table,10,277,Chicago Bears,Dick Chapura,DT,Missouri,Big Eight,
+Draft Table,10,278,Denver Broncos,"Wilkinson, RafeRafe Wilkinson",LB,Richmond,Yankee,
+Draft Table,10,279,New York Giants,Chuck Faucette,LB,Maryland,ACC,
+Draft Table,11,280,Tampa Bay Buccaneers,Reggie Taylor,RB,Cincinnati,Ind. (I-A),
+Draft Table,11,281,Indianapolis Colts,"Reynosa, JimJim Reynosa",DE,Arizona State,Pac-10,
+Draft Table,11,282,Green Bay Packers,Patrick Scott,WR,Grambling State,SWAC,
+Draft Table,11,283,Buffalo Bills,Howard Ballard,T,Alabama A&M,SIAC,
+Draft Table,11,284,San Diego Chargers,"Goebel, JoeJoe Goebel",C,UCLA,Pac-10,
+Draft Table,11,285,St. Louis Cardinals,Todd Peat,G,Northern Illinois,Ind. (I-A),
+Draft Table,11,286,Detroit Lions,"Siverling, BrianBrian Siverling",TE,Penn State,Ind. (I-A),
+Draft Table,11,287,Houston Oilers,John Davis,G,Georgia Tech,ACC,
+Draft Table,11,288,Los Angeles Raiders,Chris McLemore,RB,Arizona,Pac-10,
+Draft Table,11,289,Pittsburgh Steelers,Paul Oswald,C,Kansas,Big Eight,
+Draft Table,11,290,New Orleans Saints,"Wells, ArthurArthur Wells",TE,Grambling State,SWAC,
+Draft Table,11,291,Dallas Cowboys,"Ward, JeffJeff Ward",K,Texas,SWC,
+Draft Table,11,292,Atlanta Falcons,Elbert Shelley †,S,Arkansas State,Southland,
+Draft Table,11,293,Miami Dolphins,"Mann, TerenceTerence Mann",DT,SMU,SWC,
+Draft Table,11,294,Los Angeles Raiders,Mario Perry,TE,Ole Miss,SEC,
+Draft Table,11,295,Minnesota Vikings,Brent Pease,QB,Montana,Big Sky,
+Draft Table,11,296,Cincinnati Bengals,Jim Warne,T,Arizona State,Pac-10,
+Draft Table,11,297,Seattle Seahawks,"Oliver, DarrylDarryl Oliver",RB,Miami (FL),Ind. (I-A),
+Draft Table,11,298,Kansas City Chiefs,"Richardson, CraigCraig Richardson",WR,Eastern Washington,Ind. (I-AA),
+Draft Table,11,299,Denver Broncos,"Roberts, SteveSteve Roberts",DE,Washington,Pac-10,
+Draft Table,11,300,New York Jets,Kirk Timmer,LB,Montana State,Big Sky,
+Draft Table,11,301,San Francisco 49ers,Calvin Nicholas,WR,Grambling State,SWAC,
+Draft Table,11,302,New England Patriots,"Reveiz, CarlosCarlos Reveiz",K,Tennessee,SEC,
+Draft Table,11,303,Cleveland Browns,"Brewton, LarryLarry Brewton",DB,Temple,Ind. (I-A),
+Draft Table,11,304,Washington Redskins,"Brown, LaronLaron Brown",WR,Texas,SWC,
+Draft Table,11,305,Chicago Bears,Tim Jessie,RB,Auburn,SEC,
+Draft Table,11,306,Denver Broncos,"Neal, TommyTommy Neal",RB,Maryland,ACC,
+Draft Table,11,307,New York Giants,Dave Walter,QB,Michigan Tech,Ind. (Div. II),
+Draft Table,12,308,Tampa Bay Buccaneers,"Cooper, ScottScott Cooper",DT,Kearney State,,
+Draft Table,12,309,Indianapolis Colts,David Adams,RB,Arizona,Pac-10,
+Draft Table,12,310,San Diego Chargers,"Greenwood, MarcusMarcus Greenwood",RB,UCLA,Pac-10,
+Draft Table,12,311,Buffalo Bills,Joe McGrail,DT,Delaware,Yankee,
+Draft Table,12,312,Seattle Seahawks,Wes Dove,DE,Syracuse,Ind. (I-A),
+Draft Table,12,313,Tampa Bay Buccaneers,Mike Shula,QB,Alabama,SEC,
+Draft Table,12,314,Houston Oilers,Ira Valentine,RB,Texas A&M,SWC,
+Draft Table,12,315,Detroit Lions,Gary Lee,WR,Georgia Tech,ACC,
+Draft Table,12,316,Philadelphia Eagles,Bobby Morse,RB,Michigan State,Big Ten,
+Draft Table,12,317,Pittsburgh Steelers,Theo Young,TE,Arkansas,SWC,
+Draft Table,12,318,Dallas Cowboys,"Armstrong, ScottScott Armstrong",LB,Florida,SEC,
+Draft Table,12,319,New Orleans Saints,"Sorrells, TyroneTyrone Sorrells",G,Georgia Tech,ACC,
+Draft Table,12,320,Atlanta Falcons,Larry Emery,RB,Wisconsin,Big Ten,
+Draft Table,12,321,New York Giants,Bill Berthusen,DT,Iowa State,Big Eight,
+Draft Table,12,322,Miami Dolphins,Jim Karsatos,QB,Ohio State,Big Ten,
+Draft Table,12,323,Minnesota Vikings,"Williams, KeithKeith Williams",DT,Florida,SEC,
+Draft Table,12,324,Seattle Seahawks,Tony Burse,RB,Middle Tennessee State,OVC,
+Draft Table,12,325,Kansas City Chiefs,Bruce Holmes,LB,Minnesota,Big Ten,
+Draft Table,12,326,Los Angeles Rams,Alonzo Williams,RB,Mesa State,,
+Draft Table,12,327,New York Jets,"Ransdell, BillBill Ransdell",QB,Kentucky,SEC,
+Draft Table,12,328,Cincinnati Bengals,John Holifield,RB,West Virginia,Ind. (I-A),
+Draft Table,12,329,New York Giants,Chad Stark,RB,North Dakota State,NCC,
+Draft Table,12,330,New England Patriots,Elgin Davis,RB,UCF,Ind. (Div. II),
+Draft Table,12,331,Washington Redskins,Ray Hitchcock,C,Minnesota,Big Ten,
+Draft Table,12,332,Los Angeles Rams,Fred Stokes,DE,Georgia Southern,Ind. (I-AA),
+Draft Table,12,333,Chicago Bears,Eric Jeffries,CB,Texas,SWC,
+Draft Table,12,334,Denver Broncos,Tyrone Braxton †,S,North Dakota State,NCC,
+Draft Table,12,335,Green Bay Packers,Norman Jefferson,CB,LSU,SEC,
+Draft Table,1,,Seattle Seahawks,Brian Bosworth,LB,Oklahoma,Big Eight,
+Draft Table,3,,Tampa Bay Buccaneers,Dan Sileo,DT,Miami (FL),Ind. (I-A),
+Draft Table,4,,Philadelphia Eagles,Cris Carter‡†,WR,Ohio State,Big Ten,

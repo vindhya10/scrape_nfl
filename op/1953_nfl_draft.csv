@@ -1,0 +1,362 @@
+Section,Round,pick,team,player,position,college
+Draft Table,1,1,San Francisco 49ers,Harry Babcock,End,Georgia
+Draft Table,1,2,Baltimore Colts,Billy Vessels,Halfback,Oklahoma
+Draft Table,1,3,Washington Redskins,Jack Scarbath,Back,Maryland
+Draft Table,1,4,Chicago Cardinals,Johnny Olszewski,Fullback,California
+Draft Table,1,5,Pittsburgh Steelers,Ted Marchibroda,Quarterback,Detroit
+Draft Table,1,6,Chicago Bears,Billy Anderson,Halfback,Compton CC
+Draft Table,1,7,Green Bay Packers,Al Carmichael,Halfback,USC
+Draft Table,1,8,New York Giants,Bobby Marlow,Halfback,Alabama
+Draft Table,1,9,Los Angeles Rams,Donn Moomaw,Center,UCLA
+Draft Table,1,10,San Francisco 49ers,Tom Stolhandske,End,Texas
+Draft Table,1,11,Cleveland Browns,Doug Atkins,End,Tennessee
+Draft Table,1,12,Los Angeles Rams,Ed Barker,End,Washington State
+Draft Table,1,13,Detroit Lions,Harley Sewell,Guard,Texas
+Draft Table,2,14,Baltimore Colts,Bernie Flowers,End,Purdue
+Draft Table,2,15,Chicago Cardinals,Jim Psaltis,Back,USC
+Draft Table,2,16,Washington Redskins,Dick Modzelewski,Defensive tackle,Maryland
+Draft Table,2,17,Chicago Bears,Zeke Bratkowski,Quarterback,Georgia
+Draft Table,2,18,Pittsburgh Steelers,John Henry Johnson,Fullback,Arizona State
+Draft Table,2,19,Green Bay Packers,Gil Reich,Back,Kansas
+Draft Table,2,20,Philadelphia Eagles,Al Conway,Back,Army
+Draft Table,2,21,San Francisco 49ers,George Morris,Center,Georgia Tech
+Draft Table,2,22,New York Giants,Eddie Crowder,Quarterback,Oklahoma
+Draft Table,2,23,Cleveland Browns,Billy Reynolds,Back,Pittsburgh
+Draft Table,2,24,Los Angeles Rams,Rudy Bukich,Quarterback,USC
+Draft Table,2,25,Detroit Lions,Gene Gedman,Back,Indiana
+Draft Table,3,26,Baltimore Colts,Buck McPhail,Back,Oklahoma
+Draft Table,3,27,Washington Redskins,Paul Dekker,End,Michigan State
+Draft Table,3,28,Chicago Cardinals,Dale Samuels,Quarterback,Purdue
+Draft Table,3,29,Pittsburgh Steelers,Marv Matuszak,Tackle,Tulsa
+Draft Table,3,30,Chicago Bears,Bill Rowekamp,Back,Missouri
+Draft Table,3,31,Green Bay Packers,Bill Forester,Tackle,SMU
+Draft Table,3,32,San Francisco 49ers,Bob St. Clair,Offensive tackle,San Francisco
+Draft Table,3,33,New York Giants,Cal Roberts,Tackle,Gustavus Adolphus
+Draft Table,3,34,Philadelphia Eagles,Don Johnson,Back,California
+Draft Table,3,35,Cleveland Browns,Fred Bruney,Back,Ohio State
+Draft Table,3,36,Los Angeles Rams,Bob Fry,Tackle,Kentucky
+Draft Table,3,37,Cleveland Browns,Gene Donaldson,Guard,Kentucky
+Draft Table,3,38,Cleveland Browns,Jim Hietikko,Tackle,Ohio State
+Draft Table,4,39,Baltimore Colts,Tom Catlin,Center,Oklahoma
+Draft Table,4,40,Chicago Cardinals,Buck Martin,End,Georgia Tech
+Draft Table,4,41,Washington Redskins,Don Boll,Guard,Nebraska
+Draft Table,4,42,Chicago Bears,Joe Koch,Back,Wake Forest
+Draft Table,4,43,Pittsburgh Steelers,Lloyd Colteryahn,End,Maryland
+Draft Table,4,44,Green Bay Packers,Gib Dawson,Back,Texas
+Draft Table,4,45,New York Giants,Dewayne Douglas,Tackle,Florida
+Draft Table,4,46,Philadelphia Eagles,George Mrkonic,Guard,Kansas
+Draft Table,4,47,San Francisco 49ers,Ed Fullerton,Back,Maryland
+Draft Table,4,48,Cleveland Browns,Dick Tamburo,Center,Michigan State
+Draft Table,4,49,Los Angeles Rams,Willie Roberts,End,Tulsa
+Draft Table,4,50,Detroit Lions,Charlie Ane,Tackle,USC
+Draft Table,5,50,Baltimore Colts,Jack Little,Tackle,Texas A&M
+Draft Table,5,51,Washington Redskins,Nick Carras,Back,Missouri
+Draft Table,5,52,Chicago Cardinals,Bill Shalosky,Guard,Cincinnati
+Draft Table,5,53,Pittsburgh Steelers,Bob Gaona,Tackle,Wake Forest
+Draft Table,5,54,Chicago Bears,Stan Jones,Guard,Maryland
+Draft Table,5,55,Green Bay Packers,Roger Zatkoff,Tackle,Michigan
+Draft Table,5,56,Philadelphia Eagles,Eddie Bell,Halfback,Penn
+Draft Table,5,57,San Francisco 49ers,Hal Miller,Tackle,Georgia Tech
+Draft Table,5,58,New York Giants,Buford Long,Back,Florida
+Draft Table,5,59,Cleveland Browns,Bob Van Doren,End,USC
+Draft Table,5,60,Los Angeles Rams,Tom Scott,End,Virginia
+Draft Table,5,61,Philadelphia Eagles,Rex Smith,End,Illinois
+Draft Table,6,62,Baltimore Colts,Jim Sears,Back,USC
+Draft Table,6,63,Chicago Cardinals,Tony Curcillo,Back,Ohio State
+Draft Table,6,64,Los Angeles Rams,Paul Miller,Tackle,LSU
+Draft Table,6,65,Chicago Bears,Art DeCarlo,Back,Georgia
+Draft Table,6,66,Pittsburgh Steelers,Tom Barton,Guard,Clemson
+Draft Table,6,67,Green Bay Packers,Bob Kennedy,Guard,Wisconsin
+Draft Table,6,68,Chicago Bears,Kline Gilbert,Tackle,Ole Miss
+Draft Table,6,69,New York Giants,Bob Peviani,Guard,USC
+Draft Table,6,70,Chicago Cardinals,Tom Higgins,Tackle,North Carolina
+Draft Table,6,71,Cleveland Browns,Don Steinbrunner,End,Washington State
+Draft Table,6,72,Los Angeles Rams,Howard Waugh,Back,Tulsa
+Draft Table,6,73,Detroit Lions,Ollie Spencer,Tackle,Kansas
+Draft Table,7,74,Baltimore Colts,Bill Athey,Guard,Baylor
+Draft Table,7,75,Chicago Bears,Bucky McElroy,Back,Mississippi Southern
+Draft Table,7,76,Philadelphia Eagles,Jack Erickson,Tackle,Beloit
+Draft Table,7,77,Pittsburgh Steelers,John Alderton,End,Maryland
+Draft Table,7,78,Chicago Bears,Don Bingham,Back,Sul Ross
+Draft Table,7,79,Green Bay Packers,Jim Ringo,Center,Syracuse
+Draft Table,7,80,New York Giants,Don Branby,End,Colorado
+Draft Table,7,81,Philadelphia Eagles,Ray Malavasi,Guard,Mississippi State
+Draft Table,7,82,San Francisco 49ers,Paul Carr,Back,Houston
+Draft Table,7,83,Cleveland Browns,Gene Filipski,Back,Villanova
+Draft Table,7,84,Los Angeles Rams,Bobby Reynolds,Back,Nebraska
+Draft Table,7,85,Detroit Lions,Joe Schmidt,Linebacker,Pittsburgh
+Draft Table,8,86,Baltimore Colts,Jim Prewett,Tackle,Tulsa
+Draft Table,8,87,Chicago Cardinals,Jerry Watford,Guard,Alabama
+Draft Table,8,88,Washington Redskins,Lew Weidensaul,End,Maryland
+Draft Table,8,89,Chicago Bears,John Kreamcheck,Tackle,William & Mary
+Draft Table,8,90,Pittsburgh Steelers,Lowell W. Perry,End,Michigan
+Draft Table,8,91,Green Bay Packers,Lauren Hargrove,Back,Georgia
+Draft Table,8,92,Philadelphia Eagles,Jess Richardson,Tackle,Alabama
+Draft Table,8,93,San Francisco 49ers,Doug Hogland,Tackle,Oregon State
+Draft Table,8,94,New York Giants,Don Beck,Back,Notre Dame
+Draft Table,8,95,Cleveland Browns,Carlton Massey,End,Texas
+Draft Table,8,96,Los Angeles Rams,Bob Morgan,Tackle,Maryland
+Draft Table,8,97,Detroit Lions,Lew Carpenter,Back,Arkansas
+Draft Table,9,98,Baltimore Colts,Bob Blair,End,TCU
+Draft Table,9,99,Chicago Cardinals,Ed Husmann,Guard,Nebraska
+Draft Table,9,100,Chicago Cardinals,Avatus Stone,Back,Syracuse
+Draft Table,9,101,Pittsburgh Steelers,Pat Sarnese,Tackle,Temple
+Draft Table,9,102,Chicago Bears,Bruno Ashley,Tackle,East Texas State
+Draft Table,9,103,Green Bay Packers,Floyd Harrawood,Tackle,Tulsa
+Draft Table,9,104,San Francisco 49ers,Hal Ledyard,Back,Chattanooga
+Draft Table,9,105,New York Giants,Jim Gray,Back,Panola
+Draft Table,9,106,Philadelphia Eagles,Roger French,End,Minnesota
+Draft Table,9,107,Cleveland Browns,Bob McNamara,Back,Minnesota
+Draft Table,9,108,Los Angeles Rams,Brad Myers,Back,Bucknell
+Draft Table,9,109,Detroit Lions,Carlton McCormick,Center,TCU
+Draft Table,10,110,Baltimore Colts,John Cole,Back,Arkansas
+Draft Table,10,111,Chicago Cardinals,Charley Berndt,Tackle,Wisconsin
+Draft Table,10,112,New York Giants,Darrow Hooper,End,Texas A&M
+Draft Table,10,113,Chicago Bears,Jimmy Moore,Back,Florida A&M
+Draft Table,10,114,Pittsburgh Steelers,Frank Holohan,Tackle,Tennessee
+Draft Table,10,115,Green Bay Packers,Vic Rimkus,Guard,Holy Cross
+Draft Table,10,116,New York Giants,Charlie Maloy,Quarterback,Holy Cross
+Draft Table,10,117,Philadelphia Eagles,Tom Brookshier,Back,Colorado
+Draft Table,10,118,San Francisco 49ers,Pete Brown,Guard,Georgia Tech
+Draft Table,10,119,Cleveland Browns,Elmo Natali,Back,California (PA)
+Draft Table,10,120,Los Angeles Rams,Mick Lakos,Back,Vanderbilt
+Draft Table,10,121,Detroit Lions,Dreher Gaskin,End,Clemson
+Draft Table,11,122,Baltimore Colts,Gene Rossi,Back,Cincinnati
+Draft Table,11,123,Washington Redskins,Alex Webster,Back,NC State
+Draft Table,11,124,Chicago Cardinals,Ed Woodsum,End,Yale
+Draft Table,11,125,Chicago Bears,Ralph Charney,Back,Kentucky
+Draft Table,11,126,Chicago Bears,Jim Slowey,Center,Georgetown
+Draft Table,11,127,Green Bay Packers,Joe Johnson,Back,Boston College
+Draft Table,11,128,Philadelphia Eagles,Bob Pollard,Back,Penn State
+Draft Table,11,129,San Francisco 49ers,Al Charlton,Back,Washington State
+Draft Table,11,130,New York Giants,Jim Ruehl,Center,Ohio State
+Draft Table,11,131,Cleveland Browns,Dick Hilinski,Tackle,Ohio State
+Draft Table,11,132,Los Angeles Rams,Jim Bailey,Back,Miami (OH)
+Draft Table,11,133,Detroit Lions,Elmer Messenger,Guard,Washington State
+Draft Table,12,134,Baltimore Colts,Kaye Vaughan,Guard,Tulsa
+Draft Table,12,135,Chicago Cardinals,Chuck Spaulding,Back,Wyoming
+Draft Table,12,136,Washington Redskins,Buzz Nutter,Center,VPI
+Draft Table,12,137,Chicago Bears,Jim Lawrence,Tackle,Duke
+Draft Table,12,138,Pittsburgh Steelers,Jerry Robertson,Back,Kansas
+Draft Table,12,139,Green Bay Packers,Dick Curran,Back,Arizona State
+Draft Table,12,140,San Francisco 49ers,Red Leach,Guard,Duke
+Draft Table,12,141,New York Giants,Joe Matesic,Tackle,Arizona State
+Draft Table,12,142,Philadelphia Eagles,George Porter,Tackle,San Jose State
+Draft Table,12,143,Cleveland Browns,Elmer Wilhoite,Guard,USC
+Draft Table,12,144,Los Angeles Rams,Chuck Doud,Guard,UCLA
+Draft Table,12,145,Detroit Lions,Larry Spencer,Back,Wake Forest
+Draft Table,13,146,Baltimore Colts,Bobby Morehead,Back,Georgia Tech
+Draft Table,13,147,Chicago Cardinals,Frank McPhee,End,Princeton
+Draft Table,13,148,Chicago Cardinals,Ronnie Morris,Back,Tulsa
+Draft Table,13,149,Pittsburgh Steelers,Leo Davis,End,Bradley
+Draft Table,13,150,Chicago Bears,Larry Strickland,Center,North Texas State
+Draft Table,13,151,Green Bay Packers,Bob Orders,Center,West Virginia
+Draft Table,13,152,New York Giants,Jack McShulski,End,Kansas State
+Draft Table,13,153,Philadelphia Eagles,Ray Westort,Guard,Utah
+Draft Table,13,154,San Francisco 49ers,Bill Earley,Back,Washington
+Draft Table,13,155,Cleveland Browns,Galen Fiss,Back,Kansas
+Draft Table,13,156,Los Angeles Rams,Andy Matto,Tackle,Cincinnati
+Draft Table,13,157,Detroit Lions,Bob Thomas,End,Washington & Lee
+Draft Table,14,158,Baltimore Colts,Frank Continetti,Guard,George Washington
+Draft Table,14,159,Chicago Cardinals,Dick Sprague,Back,Washington
+Draft Table,14,160,Washington Redskins,Ed Timmerman,Back,Michigan State
+Draft Table,14,161,Chicago Bears,Harland Carl,Back,Wisconsin
+Draft Table,14,162,Pittsburgh Steelers,Charley Montgomery,Tackle,Mississippi
+Draft Table,14,163,Green Bay Packers,Charley Wrenn,Tackle,Texas Christian
+Draft Table,14,164,Philadelphia Eagles,Roy Bailey,Back,Tulane
+Draft Table,14,165,San Francisco 49ers,Tom Fletcher,Back,Arizona State
+Draft Table,14,166,New York Giants,J. L. Hall,Back,Florida
+Draft Table,14,167,Cleveland Browns,Gern Nagler,End,Santa Clara
+Draft Table,14,168,Los Angeles Rams,Frank James,Guard,Houston
+Draft Table,14,169,Detroit Lions,Jack Barger,Tackle,New Mexico
+Draft Table,15,170,Baltimore Colts,Buddy Sutton,Back,Arkansas
+Draft Table,15,171,Washington Redskins,Dave Suminski,Tackle,Wisconsin
+Draft Table,15,172,Chicago Cardinals,Nick Chickillo,Guard,Miami (FL)
+Draft Table,15,173,Pittsburgh Steelers,Bob O'Neil,End,Notre Dame
+Draft Table,15,174,Chicago Bears,Ralph Jecha,Guard,Northwestern
+Draft Table,15,175,Green Bay Packers,Gene Helwig,Back,Tulsa
+Draft Table,15,176,San Francisco 49ers,Charley Genthner,Tackle,Texas
+Draft Table,15,177,New York Giants,Dick Bowman,Guard,Oklahoma
+Draft Table,15,178,Philadelphia Eagles,Willie Irvin,End,Florida A&M
+Draft Table,15,179,Cleveland Browns,Johnny Carson,End,Georgia
+Draft Table,15,180,Los Angeles Rams,Tom Carroll,Back,Oklahoma
+Draft Table,15,181,Detroit Lions,Ted Topor,Back,Michigan
+Draft Table,16,182,Baltimore Colts,Jim Currin,End,Dayton
+Draft Table,16,183,Chicago Cardinals,Jimmy Lear,Back,Mississippi
+Draft Table,16,184,Washington Redskins,Jim Slay,End,Mississippi
+Draft Table,16,185,Chicago Bears,John Hatley,Tackle,Sul Ross
+Draft Table,16,186,Pittsburgh Steelers,John Zachary,Back,Miami (OH)
+Draft Table,16,187,Green Bay Packers,John Hlay,Back,Ohio State
+Draft Table,16,188,New York Giants,Bill Skyinskus,Guard,Syracuse
+Draft Table,16,189,Philadelphia Eagles,Bud Wallace,Back,North Carolina
+Draft Table,16,190,San Francisco 49ers,Fred During,End,Bowling Green
+Draft Table,16,191,Cleveland Browns,Eric Kuykendall,Back,Illinois
+Draft Table,16,192,Los Angeles Rams,Ben DeLoe,Tackle,Mississippi State
+Draft Table,16,193,Detroit Lions,Bob Volonnino,Guard,Army/Villanova
+Draft Table,17,194,Baltimore Colts,George Rambour,Tackle,Dartmouth
+Draft Table,17,195,Washington Redskins,Bob Haner,Back,Villanova
+Draft Table,17,196,Chicago Cardinals,Earl Heninger,Back,Purdue
+Draft Table,17,197,Pittsburgh Steelers,Reed Quinn,Back,Florida
+Draft Table,17,198,Chicago Bears,Bob Beal,End,California
+Draft Table,17,199,Green Bay Packers,Bill Georges,End,Texas
+Draft Table,17,200,Philadelphia Eagles,Tony Rados,Back,Penn State
+Draft Table,17,201,San Francisco 49ers,Hugh Latham,Tackle,San Diego State
+Draft Table,17,202,New York Giants,Don Rhoden,Center,Rice
+Draft Table,17,203,Cleveland Browns,George Bean,Back,Utah
+Draft Table,17,204,Los Angeles Rams,Harland Svare,End,Washington State
+Draft Table,17,205,Detroit Lions,Ray Green,Tackle,Duke
+Draft Table,18,206,Baltimore Colts,LeRoy Labat,Back,Louisiana State
+Draft Table,18,207,Chicago Cardinals,Joe Yukica,End,Penn State
+Draft Table,18,208,Washington Redskins,Jim Turner,Back,Texas Tech
+Draft Table,18,209,Chicago Bears,Jim Shirley,Back,Clemson
+Draft Table,18,210,Pittsburgh Steelers,Carl Holben,Tackle,Duke
+Draft Table,18,211,Green Bay Packers,Jim Philee,Back,Bradley
+Draft Table,18,212,San Francisco 49ers,Stan Wacholz,End,San Jose State
+Draft Table,18,213,New York Giants,Phil Suwall,Back,Western Maryland
+Draft Table,18,214,Philadelphia Eagles,Marv Trauth,Tackle,Mississippi
+Draft Table,18,215,Cleveland Browns,Dick Batten,Tackle,Pacific
+Draft Table,18,216,Los Angeles Rams,Lew Jones,Tackle,Wabash
+Draft Table,18,217,Detroit Lions,Ed Mioduszewski,Back,William & Mary
+Draft Table,19,218,Baltimore Colts,Bill Powell,Back,California
+Draft Table,19,219,Washington Redskins,Tom Flyzik,Tackle,George Washington
+Draft Table,19,220,Chicago Cardinals,Tom Donahue,Center,Wake Forest
+Draft Table,19,221,Pittsburgh Steelers,Jim Williams,Back,Louisville
+Draft Table,19,222,Chicago Bears,Bill Byrus,Tackle,Iowa State
+Draft Table,19,223,Green Bay Packers,Bill Lucky,Tackle,Baylor
+Draft Table,19,224,New York Giants,Hal Lehman,Tackle,Southern Mississippi
+Draft Table,19,225,Philadelphia Eagles,Pete Bachouros,Back,Illinois
+Draft Table,19,226,San Francisco 49ers,King DuClos,Tackle,Texas-El Paso
+Draft Table,19,227,Cleveland Browns,Tom Cain,Guard,Colorado
+Draft Table,19,228,Los Angeles Rams,Jack Ellena,Tackle,UCLA
+Draft Table,19,229,Detroit Lions,Paul Held,Back,San Diego State
+Draft Table,20,230,Baltimore Colts,Pete Russo,Tackle,Indiana
+Draft Table,20,231,Chicago Cardinals,Len D'Errico,Guard,Boston University
+Draft Table,20,232,Washington Redskins,Bill Link,Guard,Wake Forest
+Draft Table,20,233,Chicago Bears,Tom Mahin,Tackle,Purdue
+Draft Table,20,234,Pittsburgh Steelers,Will Lee Hayley,End,Auburn
+Draft Table,20,235,Green Bay Packers,John Harville,Back,Texas Christian
+Draft Table,20,236,Philadelphia Eagles,Rollie Arns,Center,Iowa State
+Draft Table,20,237,San Francisco 49ers,Ray Huizinga,Tackle,Northwestern
+Draft Table,20,238,New York Giants,Dick Christiansen,End,Arizona
+Draft Table,20,239,Cleveland Browns,Chuck Noll,Linebacker,Dayton
+Draft Table,20,240,Los Angeles Rams,Bob Morford,Back,College of Idaho
+Draft Table,20,241,Detroit Lions,Gerry Hart,Tackle,Army/Mississippi State
+Draft Table,21,242,Baltimore Colts,Frank Kirby,Tackle,Bucknell
+Draft Table,21,243,Washington Redskins,Jim Dublinski,Center,Utah
+Draft Table,21,244,Chicago Cardinals,Joe Curtis,End,Alabama
+Draft Table,21,245,Pittsburgh Steelers,Don Earley,Guard,South Carolina
+Draft Table,21,246,Chicago Bears,Wayne Martin,End,Texas Christian
+Draft Table,21,247,Green Bay Packers,Bob Conway,Back,Alabama
+Draft Table,21,248,San Francisco 49ers,Ken Bahnsen,End,North Texas State
+Draft Table,21,249,New York Giants,Gene Bullard,Tackle,Louisiana College
+Draft Table,21,250,Philadelphia Eagles,Hal Brooks,Tackle,Washington & Lee
+Draft Table,21,251,Cleveland Browns,Bill Crockett,Guard,Rice
+Draft Table,21,252,Los Angeles Rams,Dick Gordon,Tackle,Toledo
+Draft Table,21,253,Detroit Lions,Bob Tata,Back,Virginia
+Draft Table,22,254,Baltimore Colts,Merlin Gish,Center,Kansas
+Draft Table,22,255,Chicago Cardinals,Hal Lokovsek,Tackle,Washington State
+Draft Table,22,256,Washington Redskins,Ed Pucci,Guard,USC
+Draft Table,22,257,Chicago Bears,Wayne Wood,Tackle,Memphis State
+Draft Table,22,258,Pittsburgh Steelers,Ed O'Connor,Tackle,Maryland
+Draft Table,22,259,Green Bay Packers,Bill Turnbeaugh,Tackle,Auburn
+Draft Table,22,260,New York Giants,Mike Kelley,End,Florida
+Draft Table,22,261,Philadelphia Eagles,Laurie LeClaire,Back,Michigan
+Draft Table,22,262,San Francisco 49ers,Laverne Robbins,Guard,Midwestern State (TX)
+Draft Table,22,263,Cleveland Browns,Byrd Looper,Back,Duke
+Draft Table,22,264,Los Angeles Rams,George Porter,Tackle,Southwest Texas State
+Draft Table,22,265,Detroit Lions,Pete Retzlaff,Tight end,South Dakota State
+Draft Table,23,266,Baltimore Colts,Mike Houseplan,Guard,Tulane
+Draft Table,23,267,Washington Redskins,Ed Bierne,End,Detroit
+Draft Table,23,268,Chicago Cardinals,Jim Root,Back,Miami (OH)
+Draft Table,23,269,Pittsburgh Steelers,Ray Correll,Guard,Kentucky
+Draft Table,23,270,Chicago Bears,Jim Mask,End,Mississippi
+Draft Table,23,271,Green Bay Packers,Bill Murray,End,American International
+Draft Table,23,272,Philadelphia Eagles,Jeff Knox,End,Georgia Tech
+Draft Table,23,273,San Francisco 49ers,Travis Hunt,Tackle,Alabama
+Draft Table,23,274,New York Giants,Ted Kukowski,Center,Navy/Syracuse
+Draft Table,23,275,Cleveland Browns,Ronnie Kent,Back,Tulane
+Draft Table,23,276,Los Angeles Rams,Larry Willoughby,Back,Fresno State
+Draft Table,23,277,Detroit Lions,Carl Karilivacz,Back,Syracuse
+Draft Table,24,278,Baltimore Colts,Monte Brethauer,End,Oregon
+Draft Table,24,279,Chicago Cardinals,Brad Glass,Guard,Princeton
+Draft Table,24,280,Washington Redskins,Stan Butterworth,Back,Bucknell
+Draft Table,24,281,Chicago Bears,Paul Hatcher,Center,Arkansas City J.C.
+Draft Table,24,282,Pittsburgh Steelers,Bob Schneidenbach,Back,Miami (FL)
+Draft Table,24,283,Green Bay Packers,Jim Haslam,Tackle,Tennessee
+Draft Table,24,284,San Francisco 49ers,Ed Morgan,Back,Tennessee
+Draft Table,24,285,New York Giants,Charley Kubes,Guard,Minnesota
+Draft Table,24,286,Philadelphia Eagles,Eli Romero,Back,Wichita State
+Draft Table,24,287,Cleveland Browns,John Labends,Tackle,Wittenberg
+Draft Table,24,288,Los Angeles Rams,Marlow Gudmundson,Back,North Dakota State
+Draft Table,24,289,Detroit Lions,Truett Grant,Tackle,Duke
+Draft Table,25,290,Baltimore Colts,Joe Szombathy,End,Syracuse
+Draft Table,25,291,Washington Redskins,Art Hurd,Guard,Maryland
+Draft Table,25,292,Chicago Cardinals,Haywood Sullivan,Back,Florida
+Draft Table,25,293,Pittsburgh Steelers,Vic Hampel,End,Houston
+Draft Table,25,294,Chicago Bears,Clyde Pickard,Guard,Wake Forest
+Draft Table,25,295,Green Bay Packers,Ike Jones,End,UCLA
+Draft Table,25,296,New York Giants,Dan Drake,Back,Rice
+Draft Table,25,297,Philadelphia Eagles,Johnny Michels,Guard,Tennessee
+Draft Table,25,298,San Francisco 49ers,Ernie Stockert,End,UCLA
+Draft Table,25,299,Cleveland Browns,Jim Ellis,Back,Michigan State
+Draft Table,25,300,Los Angeles Rams,Ed Clemens,Center,Dayton
+Draft Table,25,301,Detroit Lions,Marv Brown,Back,East Texas State
+Draft Table,26,302,Baltimore Colts,Scott Prescott,Center,Minnesota
+Draft Table,26,303,Chicago Cardinals,Don Ringe,Tackle,Idaho
+Draft Table,26,304,Washington Redskins,Walt Ashcraft,Tackle,USC
+Draft Table,26,305,Chicago Bears,Bob Evans,Tackle,Pennsylvania
+Draft Table,26,306,Pittsburgh Steelers,"Jack ""Goose"" McClairen",End,Bethune-Cookman
+Draft Table,26,307,Green Bay Packers,George Bozanic,Back,USC
+Draft Table,26,308,Philadelphia Eagles,Harvey Achziger,Tackle,Colorado State
+Draft Table,26,309,San Francisco 49ers,Harley Cooper,Back,Arizona State
+Draft Table,26,310,New York Giants,Bill Wetzel,Back,Syracuse
+Draft Table,26,311,Cleveland Browns,Charlie Hoag,Back,Kansas
+Draft Table,26,312,Los Angeles Rams,Louie Yourkowski,Tackle,Washington
+Draft Table,26,313,Detroit Lions,Jim Dooley,Center,Penn State
+Draft Table,27,314,Baltimore Colts,Ray Graves,Back,Texas A&M
+Draft Table,27,315,Washington Redskins,John Zanetti,Tackle,John Carroll
+Draft Table,27,316,Chicago Cardinals,C. O. Brocato,Center,Baylor
+Draft Table,27,317,Pittsburgh Steelers,Jack Delaney,Back,Cincinnati
+Draft Table,27,318,Chicago Bears,Marvin Wahlin,Back,Arizona State
+Draft Table,27,319,Green Bay Packers,Jim McConaughey,End,Houston
+Draft Table,27,320,San Francisco 49ers,Ralph McLeod,End,Louisiana State
+Draft Table,27,321,New York Giants,"Roosevelt ""Rosey"" Brown",Offensive tackle,Morgan State
+Draft Table,27,322,Philadelphia Eagles,Earl Hersh,Back,West Chester
+Draft Table,27,323,Cleveland Browns,Jack Sisco,Center,Baylor
+Draft Table,27,324,Los Angeles Rams,Lou Welsh,Center,USC
+Draft Table,27,325,Detroit Lions,Jackie Parker,Back,Mississippi State
+Draft Table,28,326,Baltimore Colts,Joe Sabol,Back,UCLA
+Draft Table,28,327,Chicago Cardinals,Mike Prokopiak,Back,New Mexico
+Draft Table,28,328,Washington Redskins,Bob Buckley,Back,USC
+Draft Table,28,329,Chicago Bears,Jim Caldwell,Tackle,Tennessee State
+Draft Table,28,330,Pittsburgh Steelers,Joe Cimini,Tackle,Mississippi State
+Draft Table,28,331,Green Bay Packers,Zack Jordan,Back,Colorado
+Draft Table,28,332,New York Giants,Joe Ramona,Guard,Santa Clara
+Draft Table,28,333,Philadelphia Eagles,Joe Gratson,Back,Penn State
+Draft Table,28,334,San Francisco 49ers,Tom Novikoff,Back,Oregon
+Draft Table,28,335,Cleveland Browns,Ray Verkirk,Tackle,North Texas State
+Draft Table,28,336,Los Angeles Rams,Jim Murray,Tackle,Montana
+Draft Table,28,337,Detroit Lions,Laurin Pepper,Back,Southern Mississippi
+Draft Table,29,338,Baltimore Colts,Jack Alessandrini,Guard,Notre Dame
+Draft Table,29,339,Washington Redskins,Pat Shires,Back,Tennessee
+Draft Table,29,340,Chicago Cardinals,Earl Wrightenberry,Tackle,Clemson
+Draft Table,29,341,Pittsburgh Steelers,Art Massaro,Back,Washington & Jefferson
+Draft Table,29,342,Chicago Bears,Jack Lewis,End,Wake Forest
+Draft Table,29,343,Green Bay Packers,Henry O'Brien,Guard,Boston College
+Draft Table,29,344,Philadelphia Eagles,Ralph Paolone,Back,Kentucky
+Draft Table,29,345,San Francisco 49ers,Don Stillwell,End,USC
+Draft Table,29,346,New York Giants,Bob Griffis,Guard,Furman
+Draft Table,29,347,Cleveland Browns,Clell Hobson,Back,Alabama
+Draft Table,29,348,Los Angeles Rams,Ray Lewis,End,Boise J.C.
+Draft Table,29,349,Detroit Lions,Harley Rector,Tackle,Wayne State (NE)
+Draft Table,30,350,Baltimore Colts,Tom Roche,Tackle,Northwestern
+Draft Table,30,351,Chicago Cardinals,Bill Gaudreau,Back,Notre Dame
+Draft Table,30,352,Washington Redskins,Bob Mathias,Back,Stanford
+Draft Table,30,353,Chicago Bears,Bill Brehany,Quarterback,Virginia Military Inst
+Draft Table,30,354,Pittsburgh Steelers,Lou Tepe,Center,Duke
+Draft Table,30,355,Green Bay Packers,Al Barry,Guard,USC
+Draft Table,30,356,New York Giants,Stavros Canakes,Guard,Minnesota
+Draft Table,30,357,Philadelphia Eagles,Chuck Hren,Back,Northwestern
+Draft Table,30,358,Cleveland Browns,Andy Myers,Guard,Tennessee
+Draft Table,30,359,Los Angeles Rams,Fritz Phren,Back,College of the Ozarks
+Draft Table,30,360,Detroit Lions,Hal Maus,End,Montana
